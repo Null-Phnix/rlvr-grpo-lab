@@ -4,6 +4,11 @@ Config-driven RLVR/GRPO post-training experiments for reasoning models, with ver
 
 This is not presented as a DeepSeek-R1 reproduction. The goal is narrower and more useful: build an inspectable training/eval harness, run cheap local smoke tests, then scale the same workflow to rented GPUs for 3B/7B experiments.
 
+## Headline Result
+
+- `Qwen/Qwen2.5-7B-Instruct` scored `1164/1319` exact on the full GSM8K test split.
+- `149` of its `155` wrong answers still ended on a clean final answer line, so the remaining errors are math and reasoning, not formatting.
+
 ## Project Status
 
 **v1 research run is complete.** The core training/eval loop, promoted 3B branch, rejected 7B adapter branch, and full 7B no-adapter reference are all recorded with local artifacts and committed evidence.
